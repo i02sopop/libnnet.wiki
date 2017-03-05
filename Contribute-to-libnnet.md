@@ -1,6 +1,3 @@
- Contribute to libnnet project
-===============================
-
 There are six main ways to contribute to this project. The first one is test the
 program and report the bugs founded. If you find any bug, please visit the
 Testers section of this document to know how to report it to us.
