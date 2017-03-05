@@ -92,9 +92,9 @@ Here the `CONFIG_SHELL=/bin/bash` operand causes subsequent configuration-relate
 `configure` recognizes the following options to control how it operates.
 
 `--help
--h Print a summary of the options to `configure', and exit.
+-h Print a summary of the options to configure, and exit.
 --version
--V Print the version of Autoconf used to generate the `configure' script, and exit.
+-V Print the version of Autoconf used to generate the configure script, and exit.
 --cache-file=FILE Enable the cache: use and save the results of the tests in FILE, traditionally config.cache. FILE defaults to /dev/null to disable caching.
 --config-cache
 -C Alias for --cache-file=config.cache.
