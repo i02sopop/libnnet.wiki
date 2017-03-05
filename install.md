@@ -38,7 +38,7 @@ Some systems require unusual options for compilation or linking that the `config
 
 You can give `configure` initial values for configuration parameters by setting variables in the command line or in the environment. Here is an example:
 
-`./configure CC=c89 CFLAGS=-O2 LIBS=-lposix`
+```./configure CC=c89 CFLAGS=-O2 LIBS=-lposix```
 
 ####Compiling For Multiple Architectures
 You can compile the package for more than one kind of computer at the same time, by placing the object files for each architecture in their own directory.  To do this, you must use a version of `make` that supports the `VPATH` variable, such as GNU `make`. `cd` to the directory where you want the object files and executables to go and run the `configure` script. `configure` automatically checks for the source code in the directory that `configure` is in and in `..`.
@@ -62,11 +62,11 @@ For packages that use the X Window System, `configure` can usually find the X in
 ####Specifying the System Type
 There may be some features `configure` cannot figure out automatically, but needs to determine by the type of machine the package will run on. Usually, assuming the package is built to be run on the _same_ architectures, `configure` can figure that out, but if it prints a message saying it cannot guess the machine type, give it the `--build=TYPE` option. TYPE can either be a short name for the system type, such as `sun4`, or a canonical name which has the form:
 
-`CPU-COMPANY-SYSTEM`
+```CPU-COMPANY-SYSTEM```
 
 where SYSTEM can have one of these forms:
 
-`OS KERNEL-OS`
+```OS KERNEL-OS```
 
 See the file `config.sub` for the possible values of each field. If `config.sub` isn't included in this package, then this package doesn't need to know the machine type.
 
@@ -80,11 +80,11 @@ If you want to set default values for `configure` scripts to share, you can crea
 ####Defining Variables
 Variables not defined in a site shell script can be set in the environment passed to `configure`. However, some packages may run configure again during the build, and the customized values of these variables may be lost. In order to avoid this problem, you should set them in the `configure' command line, using `VAR=value`. For example:
 
-`./configure CC=/usr/local2/bin/gcc`
+```./configure CC=/usr/local2/bin/gcc```
 
 causes the specified `gcc' to be used as the C compiler (unless it is overridden in the site shell script). Here is a another example:
 
-`/bin/bash ./configure CONFIG_SHELL=/bin/bash`
+```/bin/bash ./configure CONFIG_SHELL=/bin/bash```
 
 Here the `CONFIG_SHELL=/bin/bash` operand causes subsequent configuration-related scripts to be executed by `/bin/bash`.
 
