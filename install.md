@@ -91,7 +91,7 @@ Here the `CONFIG_SHELL=/bin/bash` operand causes subsequent configuration-relate
 ####`configure` Invocation
 `configure` recognizes the following options to control how it operates.
 
-`--help
+```--help
 -h Print a summary of the options to configure, and exit.
 --version
 -V Print the version of Autoconf used to generate the configure script, and exit.
@@ -102,4 +102,4 @@ Here the `CONFIG_SHELL=/bin/bash` operand causes subsequent configuration-relate
 --silent
 -q Do not print messages saying which checks are being made. To suppress all normal output, redirect it to /dev/null (any error messages will still be shown).
 --srcdir=DIR Look for the package's source code in directory DIR. Usually configure can determine that directory automatically.
-configure also accepts some other, not widely useful, options. Run configure --help for more details.`
+configure also accepts some other, not widely useful, options. Run configure --help for more details.```
